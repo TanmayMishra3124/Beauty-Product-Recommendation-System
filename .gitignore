@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.streamlit/
+
+# Models
+models/*.pkl
+
+# Ignore large datasets but keep the directory structure
+Data/raw/*.csv
+Data/processed/*.csv
+!Data/raw/.gitkeep
+!Data/processed/.gitkeep

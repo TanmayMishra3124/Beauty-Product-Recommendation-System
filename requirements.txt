@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+nltk
+textblob
+vaderSentiment
+streamlit
+plotly
+joblib
+ipykernel
+nbformat
